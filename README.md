@@ -15,6 +15,9 @@
 ✩ - sign my atabook and send gimmicks to my strawpage!! - ✩
 </p>
 <p align="center">
+(oh, and color my tree too!!)
+</p>
+<p align="center">
    <img src="https://i.imgur.com/RwNvI0r.gif" />  <img src="https://i.imgur.com/BQRbASV.gif" />  <img src="https://i.imgur.com/6Eco4wz.gif" />
 </p>
 <p align="center">
