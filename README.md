@@ -119,32 +119,41 @@
     <p align="left">
   ✩ - Yatta (Dandy's World) ; high kin | ✅
   </p>
+    <p align="left">
+  ✩ - Poppy (Dandy's World) ; high kin | ✅
+  </p>
+      <p align="left">
+  ✩ - Slushi (Chikn Nuggit) ; high kin | ✅
+  </p>
   <p align="left">
   ✩ - Beef Boss (Poofesure) ; high kin | ❌
   </p>
     <p align="left">
   ✩ - Darwin Watterson (The Amazing World Of Gumball) ; medium kin | ✅
   </p>
-  <p align="left">
-  ✩ - Honeydrop (Droplet Island) ; medium kin | ✅
+        <p align="left">
+  ✩ - Marker (BFDI) ; medium kin | ✅
+  </p>
+          <p align="left">
+  ✩ - Shelly (Dandy's World) ; medium kin | ✅
   </p>
   <p align="left">
-  ✩ - Poppy (Dandy's World) ; medium kin | ✅
+  ✩ - Honeydrop (Droplet Island) ; medium kin | ✅
   </p>
        <p align="left">
   ✩ - Martian (Fact Attack Adventures) ; medium kin | ✅
   </p>
     <p align="left">
+  ✩ - 9-Volt (WarioWare) ; medium kin | ✅
+  </p>
+      <p align="left">
   ✩ - Face (Face's Music Party) ; medium kin | ✅
   </p>
       <p align="left">
   ✩ - Flippy Doggenbottom (Toontown Rewritten) ; medium kin | ✅
   </p>
   <p align="left">
-  ✩ - Purple (Among Us show) ; medium kin | ✅
-  </p>
-  <p align="left">
-  ✩ - 9-Volt (WarioWare) ; medium kin | ✅
+  ✩ - Purple (Among Us show) ; low kin | ✅
   </p>
    <p align="left">
   ✩ - Cyan (Among Us show) ; low kin | ✅
