@@ -101,12 +101,15 @@
   <p align="left">
   ✩ - Kong (Random Toon / The Random Toon Show) ; ID kin, permashift | 😐
   </p>
+   <p align="left">
+  ✩ - Facty (Fact Attack Adventures) ; ID kin | 😐
+  </p>
+      <p align="left">
+  ✩ - Bunsen (Bunsen Is A Beast) ; ID kin | ✅
+    </p>
   <p align="left">
   ✩ - Sanjay Patel (Sanjay And Craig) ; ID kin | ✅
   </p>
-    <p align="left">
-  ✩ - Bunsen (Bunsen Is A Beast) ; ID kin | ✅
-    </p>
   <p align="left">
   ✩ - Hugh Morris (Tomodachi Life Living the Dream) ; ID kin | ✅
   </p>
@@ -165,7 +168,7 @@
   --
   </p>
   <p align="left">
-  ✅ - doubles OK! | 😐 - doubles iffy.. | ❌ - doubles DNI
+  ✅ - doubles OK! | 😐 - doubles iffy.. (ask to interact) | ❌ - doubles DNI
   </p>
   more info on my fictionkins: https://pronouns.cc/@Paraps
 </details>
@@ -210,19 +213,19 @@
 <img src="https://files.catbox.moe/cy9wsm.png"/>
 </p>
 <p align="left">
- <img src="https://files.catbox.moe/c9jlhn.gif"/>
+ <img src="https://files.catbox.moe/lpd8vf.gif"/>
 </p>
 <p align="left">
 Jack Frew (BFDI + I Can Make A Difference)
 </p>
 <p align="right">
- <img src="https://files.catbox.moe/u8ybdj.gif"/>
+ <img src="https://files.catbox.moe/ssyvoe.gif"/>
 </p>
 <p align="right">
 Kong (Random Toon / The Random Toon Show)
 </p>
 <p align="left">
- <img src="https://i.imgur.com/78h0JBy.gif"/>
+ <img src="https://files.catbox.moe/7i9388.gif"/>
 </p>
 <p align="left">
 Facty (Fact Attack Adventures)
