@@ -238,7 +238,7 @@ Facty (Fact Attack Adventures)
 </p>
 
 <p align="center">
-<img src="https://files.catbox.moe/0e77g7.png"/> <img src="https://i.imgur.com/jqYZtMj.gif"/><img src="https://i.imgur.com/jqYZtMj.gif"/> <img src="https://files.catbox.moe/mod3rg.png"/>
+<img src="https://files.catbox.moe/0e77g7.png"/> <img src="https://i.imgur.com/Nb5SGco.gif"/> <img src="https://i.imgur.com/bBotPGz.gif"/> <img src="https://files.catbox.moe/mod3rg.png"/>
 </p>
 
 <p align="center">
